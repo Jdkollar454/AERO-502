@@ -244,10 +244,10 @@ The observed plans (November 17, 2026) are one Heroku Eco dyno ($5 per month, fl
 
 ## Contact
 
-| Name | Role | GitHub |
-| --- | --- | --- |
-| Joshua Eng | Developer | [@joshEng1](https://github.com/joshEng1) |
-| Sonny Hernandez | Developer | [@SonnyHernandez90](https://github.com/SonnyHernandez90) |
+| Name | Role | Email | GitHub |
+| --- | --- | --- | --- |
+| Joshua Eng | Developer | [rekyoan@tamu.edu](mailto:rekyoan@tamu.edu) | [@joshEng1](https://github.com/joshEng1) |
+| Sonny Hernandez | Developer | [sonnyhernandez7@tamu.edu](mailto:sonnyhernandez7@tamu.edu) | [@SonnyHernandez90](https://github.com/SonnyHernandez90) |
 
 **Customer:** JD Kollar, SAE AERO Design (Texas A&M).
 
